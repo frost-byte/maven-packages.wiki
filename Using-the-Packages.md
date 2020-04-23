@@ -1,11 +1,15 @@
 # How to use the Packages
 
 Adding Github hosted maven packages is not necessarily straightforward, at least at first glance.
-To start, you must create a **Personal Access Token** under your **Github Profile** via the Developer Settings.
-Once that has been created, you need to edit or create a `settings.xml` file in the local install folder of maven
-on your OS.
 
-In **Windows**, this can be found in your User folder, `C:\Users\user_name\.m2`, for example.
+## Personal Access Token
+To start, you must create a **Personal Access Token** under your **Github Profile** via the Developer Settings.
+The bare minimum privilege required for your Personal Access Token to allow you to use Github hosted Maven Packages is **read:packages**
+
+## Local Maven Settings
+
+Once your Personal Access Token has been created, you will need to edit or create a `settings.xml` file in your local install folder of maven on your OS.
+In **Windows**, this can be found in your User folder, `C:\Users\user_name\.m2`.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -24,6 +28,7 @@ In **Windows**, this can be found in your User folder, `C:\Users\user_name\.m2`,
 Pay close attention to the **id tag**, whatever name you use here, must be used in your pom when referencing the repository.
 All this is necessary because Github requires an account and a token to download the artifacts.
 
+## Project Configuration
 Now, in the `pom.xml` of your project, you will need to add the following repository:
 
 ```xml
