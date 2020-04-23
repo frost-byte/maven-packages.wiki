@@ -18,11 +18,6 @@ In **Windows**, this can be found in your User folder, `C:\Users\user_name\.m2`,
                 <username>github_username</username>
                 <password>personal_access_token</password>
             </server>
-            <server>
-                <id>github-snapshots</id>
-                <username>github_username</username>
-                <password>personal_access_token</password>
-            </server>
         </servers>
 </settings>
 ```
